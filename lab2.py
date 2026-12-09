@@ -45,4 +45,4 @@ remainder = crc(received, gen)
 if '1' in remainder:
     print("Error Detected")
 else:
-    print("No Error Detected")
+    print("No Error detected")
